@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+  <rect width="1000" height="700" fill="#d98963"/>
+  <path d="M0 405 260 195l222 164 160-140 358 217v264H0Z" fill="#a95045"/>
+  <path d="m0 524 267-150 213 87 199-169 321 172v236H0Z" fill="#383d3a"/>
+  <path d="M0 604c190-47 340-27 489 16 195 56 333 26 511-39v119H0Z" fill="#222c2d"/>
+  <circle cx="756" cy="184" r="61" fill="#f1d398"/>
+  <path d="M483 700 540 440h93l81 260Z" fill="#d9c08f"/>
+  <text x="56" y="83" fill="#f6e8cd" font-family="Georgia,serif" font-size="34">THE LONG WAY HOME</text>
+  <path d="M56 105h262" stroke="#f6e8cd" stroke-width="2" opacity=".7"/>
+</svg>

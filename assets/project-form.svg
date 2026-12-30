@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 650">
+  <rect width="1400" height="650" fill="#d5e0b5"/>
+  <path d="M0 520C210 440 334 549 532 469s299-171 510-81 278 107 358 59v203H0Z" fill="#78905b"/>
+  <circle cx="1090" cy="178" r="100" fill="#ed855d"/>
+  <path d="M202 445c65-151 134-238 207-261 28 88 47 176 50 261Zm195 0c41-99 94-169 158-207 30 63 48 132 55 207Z" fill="#283d2c"/>
+  <text x="80" y="112" fill="#293b2b" font-family="Georgia,serif" font-size="50">FORM &amp; FIELD</text>
+  <text x="82" y="157" fill="#42533b" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">GROW WITH THE CITY</text>
+  <rect x="851" y="347" width="230" height="142" rx="8" fill="#f1eddd" transform="rotate(-8 851 347)"/>
+  <path d="M910 444c16-54 39-82 68-86 18 24 31 51 35 81Z" fill="#799358"/>
+  <circle cx="1011" cy="390" r="17" fill="#df855f"/>
+</svg>

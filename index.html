@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0D0D0F">
+    <meta id="meta-description" name="description" content="">
+    <title></title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/app.js" defer></script>
+  </head>
+  <body>
+    <aside class="site-sidebar">
+      <a class="wordmark" href="#home" aria-label="">
+        <span id="brand-mark" class="wordmark-mark" aria-hidden="true"></span>
+        <span id="brand-name" class="wordmark-name"></span>
+      </a>
+      <div class="sidebar-middle">
+        <nav class="main-nav" aria-label="">
+          <a id="nav-home" href="#home"></a>
+          <a id="nav-showreel" href="#showreel" data-open-showreel></a>
+          <a id="nav-work" href="#work"></a>
+          <a id="nav-about" href="#about"></a>
+          <a id="nav-contact" href="#contact"></a>
+        </nav>
+        <div id="filters" class="filters" role="group" aria-label=""></div>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="language-switch" role="group" aria-label="">
+          <button class="language-button is-active" type="button" data-language="tr" aria-pressed="true">TR</button>
+          <span aria-hidden="true">/</span>
+          <button class="language-button" type="button" data-language="en" aria-pressed="false">EN</button>
+        </div>
+        <button id="copy-email" class="copy-email" type="button">
+          <span aria-hidden="true">⧉</span>
+          <span id="copy-email-label"></span>
+        </button>
+        <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
+      </div>
+    </aside>
+
+    <main id="top" class="site-main">
+      <section id="home" class="hero-section">
+        <div class="hero-copy">
+          <p id="hero-eyebrow" class="eyebrow"></p>
+          <h1 id="hero-title" class="hero-title"></h1>
+          <p id="hero-description" class="hero-description"></p>
+          <div class="hero-actions">
+            <button id="hero-watch" class="button button-primary" type="button" data-open-showreel>
+              <span id="hero-watch-label"></span><span aria-hidden="true">↗</span>
+            </button>
+            <a href="#work" class="button button-secondary"><span id="hero-browse-label"></span><span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <button id="hero-visual" class="hero-visual" type="button" data-open-showreel aria-label="">
+          <img id="hero-image" alt="">
+          <span id="hero-visual-label" class="hero-visual-label"></span>
+          <span class="hero-play" aria-hidden="true">▶</span>
+        </button>
+      </section>
+
+      <section id="work" class="work-section" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div><p id="work-eyebrow" class="eyebrow"></p><h2 id="work-title"></h2></div>
+          <span id="project-count" class="project-count mono"></span>
+        </div>
+        <div id="project-grid" class="project-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="about" class="about-section">
+        <div class="section-label"><span class="section-index mono">01</span><span id="about-label"></span></div>
+        <div class="about-content">
+          <h2 id="about-title"></h2>
+          <div class="about-copy">
+            <p id="about-text"></p>
+            <a id="about-link" class="text-link" href="#contact"><span id="about-link-label"></span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <div class="section-label"><span class="section-index mono">02</span><span id="contact-label"></span></div>
+        <div class="contact-content">
+          <h2 id="contact-title"></h2>
+          <a id="contact-email" class="contact-email" href=""></a>
+          <div id="social-links" class="social-links"></div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <span id="footer-note"></span>
+        <a href="#home" id="back-to-top"><span id="back-to-top-label"></span><span aria-hidden="true">↑</span></a>
+      </footer>
+    </main>
+
+    <dialog id="lightbox" class="lightbox" aria-labelledby="lightbox-title">
+      <div class="lightbox-toolbar">
+        <p id="lightbox-category" class="eyebrow"></p>
+        <div class="lightbox-controls">
+          <button id="project-prev" class="modal-arrow" type="button" aria-label=""><span aria-hidden="true">←</span></button>
+          <button id="project-next" class="modal-arrow" type="button" aria-label=""><span aria-hidden="true">→</span></button>
+          <button id="lightbox-close" class="lightbox-close" type="button" aria-label="">×</button>
+        </div>
+      </div>
+      <div id="lightbox-media" class="lightbox-media"></div>
+      <div class="lightbox-caption">
+        <div class="modal-heading">
+          <h2 id="lightbox-title"></h2>
+          <p id="lightbox-description"></p>
+        </div>
+        <dl id="project-details" class="project-details"></dl>
+      </div>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+  <rect width="1000" height="700" fill="#b7b18b"/>
+  <rect x="0" y="473" width="1000" height="227" fill="#8b8b68"/>
+  <rect x="160" y="271" width="226" height="282" rx="15" fill="#e9e1d0"/>
+  <rect x="205" y="222" width="136" height="65" rx="14" fill="#d5c7aa"/>
+  <rect x="532" y="340" width="230" height="213" rx="15" fill="#d97958"/>
+  <rect x="580" y="293" width="133" height="58" rx="13" fill="#c56549"/>
+  <path d="M0 471h1000" stroke="#686b53" stroke-width="4"/>
+  <path d="M274 359h72M604 413h89" stroke="#899278" stroke-width="4"/>
+  <circle cx="798" cy="169" r="63" fill="#e7ca83" opacity=".85"/>
+  <text x="57" y="89" fill="#34382d" font-family="Georgia,serif" font-size="37">OBJECTS OF CARE</text>
+  <text x="60" y="126" fill="#525747" font-family="Arial,sans-serif" font-size="14" letter-spacing="4">DAILY RITUALS / 2023</text>
+</svg>

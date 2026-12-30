@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+  <rect width="1000" height="700" fill="#869da0"/>
+  <path d="M0 353c180-72 300-55 492-11 184 42 323 48 508-2v360H0Z" fill="#526e75"/>
+  <path d="M0 442 169 356l133 97 155-167 150 136 155-113 238 160v231H0Z" fill="#314b50"/>
+  <path d="M83 700V463h78v237Zm147 0V414h105v286Zm190 0V482h93v218Zm174 0V399h108v301Zm198 0V463h126v237Z" fill="#202f34"/>
+  <g fill="#e5b878"><path d="M108 494h13v22h-13zm0 52h13v22h-13zm159-89h17v24h-17zm0 56h17v24h-17zm369-90h19v23h-19zm0 52h19v23h-19zm239 70h20v26h-20z"/></g>
+  <circle cx="779" cy="175" r="51" fill="#e8bc83"/>
+  <text x="58" y="90" fill="#edf0e3" font-family="Georgia,serif" font-size="40">BLUE HOUR</text>
+  <text x="61" y="128" fill="#d0ddd4" font-family="Arial,sans-serif" font-size="14" letter-spacing="5">ISTANBUL, 20:17</text>
+</svg>

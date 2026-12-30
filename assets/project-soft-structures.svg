@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+  <rect width="1000" height="700" fill="#e8c3a7"/>
+  <path d="M0 520c175-145 279-248 430-220 102 19 189 128 298 97 91-25 161-148 272-170v473H0Z" fill="#b36f59"/>
+  <path d="M0 596c185-108 352-132 501-69 132 56 283 47 499-88v261H0Z" fill="#5b6957"/>
+  <path d="M300 573c56-172 138-264 246-275 73 107 109 197 108 275Z" fill="#e5d7b8"/>
+  <path d="M422 449c48-55 103-79 163-70" fill="none" stroke="#bd735b" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="760" cy="193" r="65" fill="#e4a95c"/>
+  <text x="56" y="90" fill="#473f36" font-family="Georgia,serif" font-size="40">SOFT STRUCTURES</text>
+  <text x="59" y="128" fill="#594f42" font-family="Arial,sans-serif" font-size="14" letter-spacing="4">A STUDY IN MOTION</text>
+</svg>
